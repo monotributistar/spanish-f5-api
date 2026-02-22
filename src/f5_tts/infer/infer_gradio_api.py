@@ -180,7 +180,7 @@ def infer_tts(
 
 
 @gpu_decorator
-def infer_for_api(text: str, ref_audio: str, ref_text: str, speed: float, target_sr: int) -> bytes:
+def infer_for_api(text: str, ref_audio: str, ref_text: str, speed: float, target_sr: int) -> tuple:
     audio, sample_rate = infer_tts(ref_audio, ref_text, text, speed)
     
     if isinstance(audio, np.ndarray):
