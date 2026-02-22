@@ -20,6 +20,7 @@ dependencies = [
     "click",
     "datasets",
     "ema_pytorch>=0.5.2",
+    "fastapi>=0.100.0",
     "gradio",
     "huggingface-hub==0.32.0",
     "jieba",
@@ -39,6 +40,7 @@ dependencies = [
     "tqdm>=4.65.0",
     "transformers",
     "transformers_stream_generator",
+    "uvicorn>=0.23.0",
     "vocos",
     "wandb",
     "x_transformers>=1.31.14",
@@ -61,5 +63,6 @@ Homepage = "https://github.com/SWivid/F5-TTS"
 [project.scripts]
 "f5-tts_infer-cli" = "f5_tts.infer.infer_cli:main"
 "f5-tts_infer-gradio" = "f5_tts.infer.infer_gradio:main"
+"f5-tts_infer-gradio-api" = "f5_tts.infer.infer_gradio_api:main"
 "f5-tts_finetune-cli" = "f5_tts.train.finetune_cli:main"
 "f5-tts_finetune-gradio" = "f5_tts.train.finetune_gradio:main"
